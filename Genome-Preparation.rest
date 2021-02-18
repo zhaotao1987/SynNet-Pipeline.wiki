@@ -23,9 +23,9 @@ Required files:
 
 **Shorten the gene names and add unique identifiers**
 
-When we first downloaded the original fasta sequences, we'll see that gene names can be named in all kinds of different fashions.
+When genome sequence files in fasta are downloaded, we'll see that gene names can be named in all kinds of different fashions.
 
-For example gene names like: 
+For example gene names in formats like: 
 
 >Aradu.20JM2 genotype-assembly-annot=V14167.a1.M1
 
@@ -39,4 +39,4 @@ For example gene names like:
 
 >Bv1_000040_cpku.t1 cDNAEvidence=88.9
 
-Except the second gene name, the 
+Except the second gene name (which may also needs a meaningful species prefix), the other ones
