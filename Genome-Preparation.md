@@ -1,7 +1,7 @@
 Believe it or not, preparing genomes for the pipeline usually can take quite some efforts. 
 Once the genomes are ready, you are half-done.
 <p>1. Check what's available<br>
-plaBi give you a nice up-to-date view of what has been published <br>
+plaBi gives you a nice up-to-date view of what has been published <br>
 [aa](https://www.plabipd.de/portal/web/guest/angiosperm-phylogenetic-view) <br>
 <br>
 2. Resources<br>
