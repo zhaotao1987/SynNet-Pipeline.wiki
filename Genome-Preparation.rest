@@ -19,7 +19,7 @@ Required files:
 
     GFF file
 
-4. Process  
+4. Process the sequence files 
 
 **Shorten the gene names and add unique identifiers**
 
@@ -37,4 +37,5 @@ For example gene names in formats like:
 
 Except the second gene name (which may also needs a meaningful species prefix), the other ones all need to be shortened. For example, removing all the characters following the white space, also better to replace dots in names, and add an unique 3-5 letters long prefix for the species. So names like >ath_AT1G01010, >Aradu_20JM2, .. look good.
 
+5. Process the GFF file
 
