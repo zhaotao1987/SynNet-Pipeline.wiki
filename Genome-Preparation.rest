@@ -33,10 +33,8 @@ For example gene names in formats like:
 
 >AT1G01010.1 | NAC domain containing protein 1 | Chr1:3760-5630 FORWARD LENGTH=429 | 201606
 
->AT1G01020.2 | ARV1 family protein | Chr1:7315-8666 REVERSE LENGTH=191 | 201606
-
->Bv1_000010_iiuw.t1 cDNAEvidence=100
-
 >Bv1_000040_cpku.t1 cDNAEvidence=88.9
 
-Except the second gene name (which may also needs a meaningful species prefix), the other ones
+Except the second gene name (which may also needs a meaningful species prefix), the other ones all needs to be shortened. For example, removing all the characters following the white space, also better to replace dots in names, and add an unique 3-5 letters long prefix for the species. So names like >ath_AT1G01010, >Aradu_20JM2, .. look good.
+
+
