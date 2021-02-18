@@ -8,9 +8,9 @@
 * [Synteny-based Phylogeny](https://www.researchsquare.com/article/rs-51378/v1)
 
 **SynNet Pipeline**
-*[Genome preparation]
-*[SynNet-Build]
-*[Adding|Removing Genomes]
+*[Genome preparation](https://github.com/zhaotao1987/SynNet-Pipeline/wiki/Genome-Preparation)
+*[SynNet-Build](https://github.com/zhaotao1987/SynNet-Pipeline/wiki/Genome-Preparation)
+*[Adding|Removing Genomes](https://github.com/zhaotao1987/SynNet-Pipeline/wiki/Genome-Preparation)
 
 ** Downstream Analysis**
 *[Network Clustering]
