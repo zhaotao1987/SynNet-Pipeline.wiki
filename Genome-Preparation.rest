@@ -82,5 +82,5 @@ aRlChr3 arl_AL3G23500 4000 6000
 This is very important when you have many species, you have to check and design unique species abbreviations, also avoiding the redundance of the first two letters in the 1st column of the bed files.
 
 
-
+So now finally you've got '*.pep' and '*.bed' files prepared for each genome. 
 
