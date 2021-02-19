@@ -9,7 +9,7 @@
 
 **Downstream Analysis**
 * [Network Clustering](https://github.com/zhaotao1987/SynNet-Pipeline/wiki/Network-Clustering)
-* [Phylogenomic Profiling](https://github.com/zhaotao1987/SynNet-Pipeline/wiki/Network-Clustering)
+* [Phylogenomic Profiling](https://github.com/zhaotao1987/SynNet-Pipeline/wiki/Phylogenomic-profiling)
 * [Syn-MRL](https://github.com/zhaotao1987/SynNet-Pipeline/wiki/Syn-MRL)
 
 **Related Publications**
