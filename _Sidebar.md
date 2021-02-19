@@ -5,7 +5,7 @@
 **SynNet Pipeline**
 * [Genome preparation](https://github.com/zhaotao1987/SynNet-Pipeline/wiki/Genome-Preparation)
 * [SynNet-Build](https://github.com/zhaotao1987/SynNet-Pipeline/wiki/SynNet-Build)
-* [Quality Control](https://github.com/zhaotao1987/SynNet-Pipeline/wiki/SynNet-Build)
+* [Quality Control](https://github.com/zhaotao1987/SynNet-Pipeline/wiki/Quality-Control)
 * [Adding | Removing Genomes](https://github.com/zhaotao1987/SynNet-Pipeline/wiki/Genome-Preparation)
 
 **Downstream Analysis**
