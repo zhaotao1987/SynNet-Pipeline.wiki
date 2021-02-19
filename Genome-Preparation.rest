@@ -72,10 +72,12 @@ You can't have the same term 'Chr1' for different species, you have to distingui
 Also note that the first two letters (case sensitive) in column 1 matter for the distinguishment, for example you may have two species abbreviations 'art'(arabidopsis thaliana) and 'arl' (arabidopsis lyrata), while it's okay to use such abbreviations, you have to make the first two letters (in column 1) different from each other in the bed file (which is used for MCScanX later). Otherwise in the comparison of 'art' and 'arl', the software can't tell which gene is from which. So in each bed file, it may looks like this: 
 
 artChr1 art_AT1G20100 1000 3000
-....
+
+...
 
 aRlChr3 arl_AL3G23500 4000 6000
-....
+
+...
 
 This is very important when you have many species, you have to check and design unique species abbreviations, also avoiding the redundance of the first two letters in the 1st column of the bed files.
 
