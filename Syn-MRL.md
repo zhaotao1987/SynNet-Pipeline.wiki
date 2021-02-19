@@ -3,3 +3,10 @@
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p><img src="https://github.com/zhaotao1987/SynNet-Pipeline/blob/master/Figure-1.jpg?raw=true" alt="" width="1076" height="806" /></p>
+<p>&nbsp;To perform such an analysis, we need to binarize all synteny network profiles, and prepare a phylip format matrix for tree inference.&nbsp;</p>
+<p>After <a href="https://github.com/zhaotao1987/SynNet-Pipeline/wiki/Phylogenomic-profiling">Phylogenomic-Profiling</a>, we have an output looks like this:&nbsp;</p>
+<p>&nbsp;Dana Dere Dgri Dism Dmel Domj Dpse Drpe Dsec Dvir Dwil Dyak<br />1 3 3 3 3 3 3 3 3 3 4 3 3<br />2 0 3 3 3 3 3 3 3 3 3 2 3<br />3 2 2 2 2 2 2 2 2 2 2 2 2<br />4 0 3 3 3 3 3 3 3 3 3 3 3<br />5 2 2 2 2 2 2 2 2 2 2 2 2</p>
+<p>We use this ouput file as the input to generate the binary data matrix.&nbsp;</p>
+<p><a href="https://github.com/zhaotao1987/Syn-MRL/blob/master/BinaryDataandTranspose.r">BinaryDataandTranspose.r</a></p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
