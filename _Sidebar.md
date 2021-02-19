@@ -8,9 +8,9 @@
 * [Adding | Removing Genomes](https://github.com/zhaotao1987/SynNet-Pipeline/wiki/Adding-%7C-Removing-Genomes)
 
 **Downstream Analysis**
-* [Network Clustering](http://www.plantcell.org/content/29/6/1278)
-* [Phylogenomic Profiling](http://www.plantcell.org/content/29/6/1278)
-* [Syn-MRL](http://www.plantcell.org/content/29/6/1278)
+* [Network Clustering](https://github.com/zhaotao1987/SynNet-Pipeline/wiki/Network-Clustering)
+* [Phylogenomic Profiling](https://github.com/zhaotao1987/SynNet-Pipeline/wiki/Network-Clustering)
+* [Syn-MRL](https://github.com/zhaotao1987/SynNet-Pipeline/wiki/Syn-MRL)
 
 **Related Publications**
 * [Plant MADS-box Synteny Networks](http://www.plantcell.org/content/29/6/1278)
