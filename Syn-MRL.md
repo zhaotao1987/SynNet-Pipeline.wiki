@@ -1,0 +1,5 @@
+<p>Syn-MRL is a way&nbsp;to reconstruct phylogenies based on microsynteny information. It combines&nbsp;synteny network analysis, matrix representation, and maximum likelihood phylogenetic inference. Syn-MRL approach proceeds by encoding phylogenomic synteny pattern profiles, obtained from a clustering of the synteny network , into a binary data matrix. We analyze this data matrix using a standard maximum likelihood (ML) reconstruction program under a binary model (here we use Mk).</p>
+<p>Such a process is similar to the MRL (Matrix Representation with Likelihood) supertree method (which uses the same data matrix as Matrix Representation with Parsimony, but with ML-based inference, yielding higher accuracy), except that MRL is based on a set of input trees, in contrast with our synteny matrix, which is based on synteny clusters.&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p><img src="https://github.com/zhaotao1987/SynNet-Pipeline/blob/master/Figure-1.jpg?raw=true" alt="" width="1076" height="806" /></p>
