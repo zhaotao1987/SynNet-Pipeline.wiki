@@ -7,6 +7,6 @@
 <p>When it's done, extra synteny blocks(*.collinearity) will be included in a folder named 'AddedBlocks'.</p>
 <p>You can run enter the folder and run 'bash <a href="https://github.com/zhaotao1987/SynNet-Pipeline/blob/master/MergeBlocks.sh">Mergeblocks.sh</a> ./'</p>
 <p>Note that what you now have is only the added relations from the new genomes. You have to combine this edgelist with your previous network (edgelist) before further analysis.&nbsp;</p>
-<p>To remove certain genome(s) from the network, you can actually re-combine the collinearity files (using Mergeblocks.sh) after removing all the collinearity files related to the unwanted genome(s).</p>
+<p>To remove certain genome(s) from the network, you can actually do this by re-combining the collinearity files (using Mergeblocks.sh) after removing all the collinearity files related to the unwanted genome(s).</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
