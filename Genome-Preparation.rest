@@ -37,7 +37,7 @@ For example gene names in formats like:
 
 Except the second gene name (which may also needs a meaningful species prefix), the other ones all need to be shortened. For example, removing all the characters following the white space, also better to replace dots in names, and add an unique 3-5 letters long prefix for the species. So names like >ath_AT1G01010, >Aradu_20JM2, .. look good.
 
-You also have to note several the other things as well.
+Note several the other things as well.
 
 1). check whether the total number of sequences in the fasta can match the records in the GFF file (counted by 'genes' of the 3rd column)
 
