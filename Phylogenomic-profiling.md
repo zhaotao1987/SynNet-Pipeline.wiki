@@ -1,6 +1,6 @@
 <p>As already mentioned in <a href="https://github.com/zhaotao1987/SynNet-Pipeline/wiki/Network-Clustering">Network Clustering</a>, Phylogenomic profiling&nbsp;is used to analyze the compositions of the clusters.</p>
 <p>Note that when using <a href="https://github.com/zhaotao1987/SynNet-Pipeline/blob/fb2303d6d97f0c7f055286256a8555144ea673d4/Phylogenomic_Profiling.r">Phylogenomic_Profiling.r</a>, you will have to define an order of your input species at <a href="https://github.com/zhaotao1987/SynNet-Pipeline/blob/fb2303d6d97f0c7f055286256a8555144ea673d4/Phylogenomic_Profiling.r#L22">Line22</a>. Better in a reasonable phylogenetic manner. Easier for you to observe the specific patterns.&nbsp;&nbsp;</p>
-<p>Below is an example of phylogenomic profiling of 62125 synteny clusters from 107 plant genomes (Zhao and Schranz 2019).&nbsp;</p>
+<p>Below is an example of phylogenomic profiling of 62125 synteny clusters (of BUSCO genes) from 107 plant genomes (Zhao and Schranz 2019).&nbsp;</p>
 <p>Zhao, T., &amp; Schranz, M. E. (2019). Network-based microsynteny analysis identifies major differences and genomic outliers in mammalian and angiosperm genomes.&nbsp;<em>Proceedings of the National Academy of Sciences</em>,&nbsp;<em>116</em>(6), 2165-2174.</p>
 <p>&nbsp;</p>
 <p><img src="https://github.com/zhaotao1987/SynNet-Pipeline/blob/master/phypro.png?raw=true" alt="" width="700" height="500" /></p>
