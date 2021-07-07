@@ -3,5 +3,4 @@
 <p>Below is an example of phylogenomic profiling of 62125 synteny clusters from 107 plant genomes (Zhao and Schranz 2019).&nbsp;</p>
 <p>Zhao, T., &amp; Schranz, M. E. (2019). Network-based microsynteny analysis identifies major differences and genomic outliers in mammalian and angiosperm genomes.&nbsp;<em>Proceedings of the National Academy of Sciences</em>,&nbsp;<em>116</em>(6), 2165-2174.</p>
 <p>&nbsp;</p>
-<p>&nbsp;</p>
 <p><img src="https://github.com/zhaotao1987/SynNet-Pipeline/blob/master/phypro.png?raw=true" alt="" width="700" height="500" /></p>
