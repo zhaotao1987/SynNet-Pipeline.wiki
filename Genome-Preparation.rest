@@ -43,7 +43,7 @@ Note several the other things as well.
 
 2) make sure no alternative transcripts or protein sequences in the fasta file for a single coding region.
 
-3) remove '*' at the end of the each sequence (which may have a problem when build sequence database by diamond later)
+3) remove '*' at the end of the each sequence (which may have a problem when build sequence database by Diamond later)
 
 
 
