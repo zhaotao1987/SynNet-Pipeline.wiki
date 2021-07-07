@@ -10,7 +10,7 @@
 **Downstream Analysis**
 * [Network Clustering](https://github.com/zhaotao1987/SynNet-Pipeline/wiki/Network-Clustering)
 * [Phylogenomic Profiling](https://github.com/zhaotao1987/SynNet-Pipeline/wiki/Phylogenomic-profiling)
-* [Syn-MRL](https://github.com/zhaotao1987/SynNet-Pipeline/wiki/Syn-MRL)
+* [Syn-MRL](https://github.com/zhaotao1987/SynNet-Pipeline/wiki/Syn_MRL)
 
 **Related Publications**
 * [Plant MADS-box Synteny Networks](http://www.plantcell.org/content/29/6/1278)
