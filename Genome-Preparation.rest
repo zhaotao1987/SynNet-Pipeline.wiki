@@ -39,11 +39,11 @@ Except the second gene name (which may also needs a meaningful species prefix), 
 
 Note several the other things as well.
 
-1). check whether the total number of sequences in the fasta can match the records in the GFF file (counted by 'genes' of the 3rd column)
+1) check whether the total number of sequences in the fasta can match the records in the GFF file (counted by 'genes' of the 3rd column)
 
-2). make sure no alternative transcripts or protein sequences in the fasta file for a single coding region.
+2) make sure no alternative transcripts or protein sequences in the fasta file for a single coding region.
 
-3). remove '*' at the end of the each sequence (which may have a problem when build sequence database by diamond later)
+3) remove '*' at the end of the each sequence (which may have a problem when build sequence database by diamond later)
 
 
 
