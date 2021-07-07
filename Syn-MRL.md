@@ -2,7 +2,7 @@
 <p>Such a process is similar to the MRL (Matrix Representation with Likelihood) supertree method (which uses the same data matrix as Matrix Representation with Parsimony, but with ML-based inference, yielding higher accuracy), except that MRL is based on a set of input trees, in contrast with our synteny matrix, which is based on synteny clusters.&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
-<p><img src="https://github.com/zhaotao1987/SynNet-Pipeline/blob/master/Figure-1.jpg?raw=true" alt="" width="1076" height="806" /></p>
+<p><img src="https://github.com/zhaotao1987/SynNet-Pipeline/blob/master/Figure-1.jpg?raw=true" alt="" width="806" height="500" /></p>
 <p>&nbsp;To perform such an analysis, we need to binarize all synteny network profiles, and prepare a phylip format matrix for tree inference.&nbsp;</p>
 <p>After <a href="https://github.com/zhaotao1987/SynNet-Pipeline/wiki/Phylogenomic-profiling">Phylogenomic-Profiling</a>, we have an output file looks like this:</p>
 <p>(for convenience, we call this file <em>clusters_profiled.txt</em>):&nbsp;</p>
