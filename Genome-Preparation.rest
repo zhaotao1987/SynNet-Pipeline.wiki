@@ -3,7 +3,7 @@ Once the genomes are ready, you are half-done.
 
 **1**. Check what's available
 
-plaBi gives you a nice up-to-date systematic view of what has been published 
+plaBiPD gives you a nice up-to-date systematic view of what has been published 
 (https://www.plabipd.de/portal/web/guest/angiosperm-phylogenetic-view)
 
 **2**. Resources
